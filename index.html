@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>임베디드 소프트웨어 엔지니어링: 신뢰성 및 전문성</title>
+    <!-- Tailwind CSS CDN 로드 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Inter 폰트 사용 설정 (Tailwind 기본 설정) 및 사용자 정의 스타일 */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc; /* 연한 배경색 */
+        }
+        /* 전문성과 신뢰성을 상징하는 다크 네이비 색상 정의 */
+        .theme-blue {
+            background-color: #0d2c4e; /* Dark Navy Blue */
+        }
+        .theme-text {
+            color: #0d2c4e;
+        }
+        .theme-accent {
+            background-color: #3b82f6; /* Bright Blue Accent */
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- 헤더 / 네비게이션 바 -->
+    <header class="theme-blue sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- 로고/사이트명 -->
+            <div class="text-2xl font-bold text-white tracking-wider">
+                Embedded<span class="text-yellow-400">Dev</span>
+            </div>
+            <!-- 네비게이션 링크 -->
+            <nav class="space-x-6 hidden md:flex">
+                <a href="#core-tech" class="text-gray-300 hover:text-white transition duration-300 font-medium">핵심 기술</a>
+                <a href="#deep-dive" class="text-gray-300 hover:text-white transition duration-300 font-medium">전문 분석</a>
+                <a href="#resources" class="text-gray-300 hover:text-white transition duration-300 font-medium">자료실</a>
+                <a href="#contact" class="text-gray-300 hover:text-white transition duration-300 font-medium">문의</a>
+            </nav>
+            <!-- 모바일 메뉴 버튼 (미구현) -->
+            <button class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- 히어로 섹션 (Hero Section) -->
+    <main>
+        <section class="theme-blue text-white py-20 md:py-32">
+            <div class="container mx-auto px-4 text-center">
+                <!-- 메인 슬로건: 신뢰성과 전문성 강조 -->
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+                    임베디드 소프트웨어 엔지니어링
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                    미래를 움직이는 시스템의 <span class="text-yellow-400 font-bold">신뢰성</span>과 <span class="text-yellow-400 font-bold">전문성</span>을 탐구합니다.
+                </p>
+                <!-- 주요 액션 버튼 -->
+                <a href="#deep-dive" class="inline-block theme-accent hover:bg-blue-600 text-white font-bold py-3 px-8 rounded-lg shadow-xl transition duration-300 transform hover:scale-105">
+                    전문 분석 읽기
+                </a>
+            </div>
+        </section>
+
+        <!-- 핵심 기술 섹션 (Core Technology) -->
+        <section id="core-tech" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 theme-text">핵심 기술과 개발 패러다임</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- 카드 1: 실시간 시스템 -->
+                    <div class="p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border border-gray-100">
+                        <div class="text-4xl mb-4 text-blue-500 font-semibold">RTOS</div>
+                        <h3 class="text-xl font-bold mb-3 theme-text">결정론적 실시간 시스템</h3>
+                        <p class="text-gray-600">
+                            안전 필수(Safety-Critical) 시스템에서 지연 시간이 예측 가능한(Deterministic) 동작을 보장하는 RTOS 커널 설계 및 태스크 스케줄링 기법을 분석합니다.
+                        </p>
+                    </div>
+
+                    <!-- 카드 2: 시스템 신뢰성 -->
+                    <div class="p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border border-gray-100">
+                        <div class="text-4xl mb-4 text-blue-500 font-semibold">Reliability</div>
+                        <h3 class="text-xl font-bold mb-3 theme-text">고가용성 및 내결함성 설계</h3>
+                        <p class="text-gray-600">
+                            하드웨어/소프트웨어 오류 발생 시에도 시스템 연속성을 유지하는 내결함성(Fault Tolerance) 설계와 자동 복구 메커니즘 구축 방안.
+                        </p>
+                    </div>
+
+                    <!-- 카드 3: 펌웨어 보안 -->
+                    <div class="p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border border-gray-100">
+                        <div class="text-4xl mb-4 text-blue-500 font-semibold">Security</div>
+                        <h3 class="text-xl font-bold mb-3 theme-text">Secure Boot 및 펌웨어 무결성</h3>
+                        <p class="text-gray-600">
+                            부팅 프로세스부터 애플리케이션 실행까지 전체 시스템의 신뢰 루트(Root of Trust)를 확보하고 무단 변조를 방지하는 보안 아키텍처.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 전문 분석 섹션 (Deep Dive) - 논문 요약 및 참조 강조 -->
+        <section id="deep-dive" class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 theme-text">전문 분석: 이종 코어 시스템의 안정성</h2>
+                
+                <div class="max-w-4xl mx-auto p-8 bg-white rounded-xl shadow-2xl border-t-4 border-blue-500">
+                    <h3 class="text-2xl font-semibold mb-4 text-blue-600">
+                        [가상 논문 요약] 이종 코어 아키텍처(Heterogeneous Core Architecture)에서의 실시간 통신 및 안정성 확보 방안 연구
+                    </h3>
+                    <p class="text-lg leading-relaxed text-gray-700 mb-6">
+                        최신 임베디드 시스템은 성능 코어(AP)와 저전력 실시간 코어(MCU)가 결합된 이종 아키텍처를 채택하는 추세입니다. 본 분석은 이러한 환경에서 두 코어 간의 안전하고 효율적인 데이터 통신을 위한 하이퍼바이저 기반의 공유 메모리 관리 기법을 중점적으로 다룹니다. 특히, 시간 결정성(Time Determinism)을 저해하지 않으면서도 높은 대역폭을 제공하는 인터럽트 제어 메커니즘 설계가 핵심 과제입니다. 성공적인 구현은 자동차 ADAS, 산업 제어 등 고신뢰성 분야에 필수적입니다.
+                    </p>
+
+                    <!-- 참조 명시 섹션 (신뢰성/전문성 강화를 위해 반드시 포함) -->
+                    <div class="border-t pt-4 mt-6">
+                        <h4 class="text-xl font-bold theme-text mb-3">참조 (References)</h4>
+                        <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+                            <li>[1] Kim, S., Park, J. (2024). *Hypervisor-Based Inter-Core Communication Mechanism for Safety-Critical Systems.* Journal of Embedded Systems. Vol 15(3), pp. 101-115. <span class="text-red-500">(가상의 참조입니다.)</span></li>
+                            <li>[2] Lee, H. (2023). *Ensuring Time Determinism in Mixed-Criticality Automotive ECUs.* IEEE Transactions on Vehicular Technology.</li>
+                            <li>[3] <span class="font-semibold">이미지 참조:</span> 본 페이지에 사용된 이미지는 모두 플레이스홀더 또는 벡터 아이콘으로, 상업적 사용을 위한 추가적인 저작권 검토가 필요합니다.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 자료실 및 커뮤니티 섹션 -->
+        <section id="resources" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 theme-text">자료실 및 전문 커뮤니티</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- 자료실 카드 -->
+                    <div class="p-6 rounded-xl shadow-lg border border-gray-100 hover:border-blue-300 transition duration-300">
+                        <h3 class="text-xl font-bold mb-3 text-blue-600">기술 문서 라이브러리</h3>
+                        <p class="text-gray-600 mb-4">
+                            RTOS, 드라이버 개발, 임베디드 리눅스 등 다양한 주제의 기술 백서와 튜토리얼을 제공합니다. (Mock Content)
+                        </p>
+                        <a href="#" class="text-sm font-medium text-blue-500 hover:text-blue-700">자료 찾아보기 &rarr;</a>
+                    </div>
+                    <!-- 커뮤니티 카드 -->
+                    <div class="p-6 rounded-xl shadow-lg border border-gray-100 hover:border-blue-300 transition duration-300">
+                        <h3 class="text-xl font-bold mb-3 text-blue-600">엔지니어 커뮤니티</h3>
+                        <p class="text-gray-600 mb-4">
+                            경험과 지식을 공유하고 복잡한 임베디드 문제를 함께 해결하는 전문 개발자 네트워크에 참여하세요.
+                        </p>
+                        <a href="#" class="text-sm font-medium text-blue-500 hover:text-blue-700">커뮤니티 가입 &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer id="contact" class="theme-blue text-gray-300 py-10">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-sm mb-4">
+                &copy; 2025 EmbeddedDev. All rights reserved. | <a href="#" class="hover:text-white">개인정보 처리방침</a>
+            </p>
+            <p class="text-xs">
+                본 웹사이트의 모든 기술 자료는 학술적 및 상업적 사용 전 반드시 원본 출처를 확인해야 합니다.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
